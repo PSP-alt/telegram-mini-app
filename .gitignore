@@ -141,3 +141,10 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Environment variables — НИКОГДА не коммитьте реальные .env файлы!
+.env
+.env.local
+.env.production
+# .env.example разрешён (не содержит секретов)
+!.env.example
